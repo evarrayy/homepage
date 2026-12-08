@@ -8,6 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
     <title>My website!</title>
     <link rel="stylesheet" href="style.css">
+    <script src="pos.js" defer></script>
 </head>
 <body>
     <div class="layout">
@@ -36,5 +37,20 @@
             <img class="animate delay-4-5" src="b.jpg" alt="Моя сасная ава" width="675" height="465"/>
         </div>
     </div>
+    <script src="oneko.js"></script>
+
+    <script>
+      window.addEventListener("load", () => {
+        const nav = document.querySelector("nav");
+        const neko = document.querySelector("#oneko");
+
+        const rect = nav.getBoundingClientRect();
+
+        neko.style.left = `${rect.right + 10}px`;
+        neko.style.top = `${rect.top}px`;
+      });
+    </script>
+    <img class="lizard" src="plushie_lizard.png" width="110" height="110"/>
+    <audio id="weh" src="weh.ogg"></audio>
 </body>
 </html>
