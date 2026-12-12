@@ -1,0 +1,109 @@
+.onest-font {
+  font-family: "Onest", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+body {
+    margin: 0;
+    background: #111118 url("pipes.svg") center / cover no-repeat fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+nav {
+    align-self: flex-start;
+    font-family: "Onest";
+    font-size: 26px;
+    margin-top: 7px;
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #E1E1EC;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+nav a:hover {
+    transform: translateY(-3px);
+    color: #eba1bc;
+}
+.nav__mainLink {
+    margin-right: 15px;
+}
+.nav__links {
+    display: flex;
+    gap: 10px;
+}
+
+.nav__links a {
+    color: #eba0ac;
+}
+.layout {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.gallery {
+    columns: 2;
+    column-gap: 15px;
+    font-family: "Onest";
+    background: #181822;
+    color: #E1E1EC;
+    padding: 20px;
+    width: 670px;
+    border: 3px solid #37374E;
+}
+
+.gallery img {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+    break-inside: avoid;
+    transition: transform 0.2s ease, 0.2s ease;
+}
+.gallery img:hover {
+    transform: scale(1.01);
+    cursor: pointer;
+}
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+
+    background: rgba(0, 0, 0, 0.85);
+
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90vh;
+    object-fit: contain;
+
+    border: 3px solid #37374E;
+
+    animation: zoomIn 0.2s ease;
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
