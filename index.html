@@ -66,6 +66,31 @@
     <div class="lizard-pos">
         <img class="lizard" src="pics/index/plushie_lizard.png" width="110" height="110"/>
     </div>
+
     <audio id="weh" src="sounds/weh.ogg"></audio>
+    <audio id="hew" src="sounds/hew.ogg"></audio>
+
+    <script>
+        const img = document.querySelector(".lizard");
+
+        const isAntiLizard = Math.random() < 0.5;
+
+        const sound = document.getElementById(
+            isAntiLizard ? "hew" : "weh"
+        );
+
+        if (isAntiLizard) {
+            img.src = "pics/index/hew.png";
+        }
+
+        img.addEventListener("click", () => {
+            img.classList.remove("active");
+            void img.offsetWidth;
+            img.classList.add("active");
+
+            sound.currentTime = 0;
+            sound.play();
+        });
+    </script>
 </body>
 </html>
