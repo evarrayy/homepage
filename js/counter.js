@@ -1,4 +1,4 @@
-const creationDate = new Date(2026, 11, 4);
+const creationDate = new Date(2026, 11, 13, 18);
 
 function updateDays() {
     const today = new Date();
@@ -6,17 +6,19 @@ function updateDays() {
     const start = Date.UTC(
         creationDate.getFullYear(),
         creationDate.getMonth(),
-        creationDate.getDate()
+      creationDate.getDate(),
+      creationDate.getHours()
     );
 
     const now = Date.UTC(
         today.getFullYear(),
         today.getMonth(),
-        today.getDate()
+      today.getDate(),
+      today.getHours()
     );
 
     document.getElementById("days").textContent =
-        Math.floor((now - start) / 86400000);
+        Math.floor((now - start) / 3600000);
 }
 
 updateDays();

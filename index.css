@@ -1,3 +1,16 @@
+@font-face {
+    font-family: "Pixeled";
+    src: url("fonts/Pixeled.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Onest";
+    src: url("fonts/Onest/Onest-VariableFont_wght.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
 .onest-font {
   font-family: "Onest", sans-serif;
   font-optical-sizing: auto;
@@ -8,7 +21,7 @@
 body {
     margin: 0;
     min-height: 100vh;
-    background: #111118 url("pipes.svg") center / cover no-repeat fixed;
+    background: #111118 url("pics/pipes.svg") center / cover no-repeat fixed;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -30,7 +43,7 @@ nav {
 nav a {
     text-decoration: none;
     color: #E1E1EC;
-    transition: transform 0.2s ease, color 0.2s ease;
+    /*transition: transform 0.2s ease, color 0.2s ease; */
 }
 nav a:hover {
     transform: translateY(-3px);
@@ -92,19 +105,14 @@ nav a:hover {
     margin: 0;
     flex-wrap: wrap;
 }
-.badges__badge {
+/*.badges__badge {
     transition: transform 0.2s ease;
-}
+}*/
 .badges__badge:hover {
         cursor: pointer;
     transform: translateY(-3px);
 }
-.lizard:hover {
-    cursor: pointer;
-}
-.lizard.active {
-    animation: shake 0.4s;
-}
+
 .counter {
     font-family: "Onest", sans-serif;
     color: rgba(166, 166, 184, 0.8);
@@ -150,3 +158,38 @@ nav a:hover {
 .delay-5 { --delay: 0.5s; }
 .delay-6 { --delay: 0.6s; }
 .delay-7 { --delay: 0.7s; }
+.lizard:hover {
+    cursor: pointer;
+}
+.lizard.active {
+    animation: shake 0.4s;
+}
+.lizard-pos {
+ transform: translate(430px, -200px);
+}
+.a88x31 {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    margin: 0;
+    flex-wrap: wrap;
+
+}
+
+/*.a88x31 a {
+    transition: transform 0.2s ease;
+   }*/
+.a88x31 a:hover {
+    cursor: pointer;
+    transform: scale(1.32);
+    z-index: 10;
+    image-rendering: pixelated;
+}
+.a88x31 img {
+    image-rendering: pixelated;
+}
+#age {
+    font-family: monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 20px;
+}

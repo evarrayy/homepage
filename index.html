@@ -2,14 +2,12 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
-    <title>My website!</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="pos.js" defer></script>
-    <script src="counter.js" defer></script>
+    <title>meeeeow!</title>
+    <link rel="stylesheet" href="index.css">
+    <script src="js/pos.js" defer></script>
+    <script src="js/counter.js" defer></script>
+    <script src="js/age.js" defer></script>
+    <link rel="icon" type="image/png" href="pics/favicon.png">
 </head>
 <body>
     <div class="layout">
@@ -17,28 +15,38 @@
             <a class="nav__mainLink" href="index.html">Evarray</a>
             <div class="nav__links">
                 <a href="about.html">/about/</a>
-                <a href="pics.html">/pics/</a>
+                <a href="cats.html">/cats/</a>
+                <a href="memes.html">/memes/</a>
             </div>
         </nav>
 
         <div class="profile">
                 <div class="profile__textBlock">
                     <h3 class="animate delay-2">(－_－) zzZ</h3>
-                    <p class="animate delay-2">приветиик~~<br>егорка, 15 лет, энтузиаст, линуксоид. занимаюсь фигней люблю котиков и лисенков <span class="maroon-p">мяу мяу</span></p>
+                    <p class="animate delay-2">приветиик~~<br>егорка, <span id="age">15.000000</span> лет, энтузиаст, линуксоид. занимаюсь фигней люблю котиков <span class="maroon-p">мяу мяу</span></p>
                     <div class="profile__badges">
-                      <a class="badges__badge animate delay-5" href="https://t.me/evarray" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Telegram-89b4fa?style=for-the-badge&logo=telegram&logoColor=11111b" alt="Telegram"></a>
-                      <a class="badges__badge animate delay-6" href="https://listenbrainz.org/user/Evarray/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/ListenBrainz-fab387?style=for-the-badge&logo=musicbrainz&logoColor=11111b" alt="ListenBrainz"></a>
-                      <a class="badges__badge animate delay-7" href="https://steamcommunity.com/id/d3v1lstr4nd/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Steam-b4befe?style=for-the-badge&logo=steam&logoColor=11111b" alt="Steam"></a>                </div>
+                      <a class="badges__badge animate delay-3" href="https://t.me/evarray" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Telegram-89b4fa?style=for-the-badge&logo=telegram&logoColor=11111b" alt="Telegram"></a>
+                      <a class="badges__badge animate delay-4" href="https://listenbrainz.org/user/Evarray/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/ListenBrainz-fab387?style=for-the-badge&logo=musicbrainz&logoColor=11111b" alt="ListenBrainz"></a>
+                      <a class="badges__badge animate delay-5" href="https://steamcommunity.com/id/d3v1lstr4nd/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Steam-b4befe?style=for-the-badge&logo=steam&logoColor=11111b" alt="Steam"></a>                </div>
                 </div>
                 <div class="pfp">
-                    <img src="a.jpg" alt="Моя сасная ава" width="220" height="220"/>
+                    <img src="pics/index/pfp.jpg" alt="Моя сасная ава" width="220" height="220"/>
                 </div>
             </div>
         <div class="meme">
-            <img src="b.jpg" alt="Моя сасная ава" width="675" height="465"/>
+            <img src="pics/index/debils.jpg" width="675" height="465"/>
+        </div>
+        <div class="a88x31">
+            <a class="animate delay-2" href="https://veselcraft.cc" target="_blank" rel="noopener noreferrer"><img src="pics/88x31/vc.gif" alt="vc"></a>
+            <a class="animate delay-3" href="https://helium.computer" target="_blank" rel="noopener noreferrer"><img src="pics/88x31/helium.gif" alt="helium"></a>
+            <a class="animate delay-4" href="https://www.tiktok.com/@evarray0" target="_blank" rel="noopener noreferrer"><img src="pics/88x31/tt.gif" alt="tt"></a>
+            <a class="animate delay-5" href="https://wiki.archlinux.org/title/Main_page" target="_blank" rel="noopener noreferrer"><img src="pics/88x31/arch.gif" alt="arch"></a>
+            <a class="animate delay-6" target="_blank" rel="noopener noreferrer"><img src="pics/88x31/lol.gif" alt="lol"></a>
+            <a class="animate delay-7" target="_blank" rel="noopener noreferrer"><img src="pics/88x31/noweb3.gif" alt="noweb3"></a>
+            <a class="animate delay-7" href="https://evarray.ru"><img src="pics/88x31/me.png" alt="me"></a>
         </div>
         <div class="counter">
-            Website is alive for <span id="days">0</span> days...
+           v0.1 | Website is alive for <span id="days">0</span> hours...
         </div>
     </div>
 
@@ -55,7 +63,9 @@
         neko.style.top = `${rect.top}px`;
       });
     </script>
-    <img class="lizard" src="plushie_lizard.png" width="110" height="110"/>
-    <audio id="weh" src="weh.ogg"></audio>
+    <div class="lizard-pos">
+        <img class="lizard" src="pics/index/plushie_lizard.png" width="110" height="110"/>
+    </div>
+    <audio id="weh" src="sounds/weh.ogg"></audio>
 </body>
 </html>

@@ -1,16 +1,19 @@
-.onest-font {
-  font-family: "Onest", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
+
+@font-face {
+    font-family: "Onest";
+    src: url("fonts/Onest/Onest-VariableFont_wght.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
 }
+
 body {
     margin: 0;
-    background: #111118 url("pipes.svg") center / cover no-repeat fixed;
+    background: #111118 url("pics/pipes.svg") center / cover no-repeat fixed;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
+
 nav {
     align-self: flex-start;
     font-family: "Onest";
@@ -23,15 +26,17 @@ nav {
 nav a {
     text-decoration: none;
     color: #E1E1EC;
-    transition: transform 0.2s ease, color 0.2s ease;
 }
+
 nav a:hover {
     transform: translateY(-3px);
     color: #eba1bc;
 }
+
 .nav__mainLink {
     margin-right: 15px;
 }
+
 .nav__links {
     display: flex;
     gap: 10px;
@@ -40,35 +45,51 @@ nav a:hover {
 .nav__links a {
     color: #eba0ac;
 }
+
 .layout {
     display: flex;
     flex-direction: column;
     gap: 7px;
 }
+
+/* GALLERY */
+
 .gallery {
-    columns: 2;
-    column-gap: 15px;
+    display: flex;
+    gap: 15px;
+
     font-family: "Onest";
     background: #181822;
     color: #E1E1EC;
     padding: 20px;
     width: 670px;
     border: 3px solid #37374E;
+    box-sizing: border-box;
+}
+
+.gallery__column {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 15px;
+    min-width: 0;
 }
 
 .gallery img {
     width: 100%;
-    max-width: 360px;
     height: auto;
     display: block;
-    margin-bottom: 15px;
-    break-inside: avoid;
-    transition: transform 0.2s ease, 0.2s ease;
+
+    transition: transform 0.2s ease;
 }
+
 .gallery img:hover {
     transform: scale(1.01);
     cursor: pointer;
 }
+
+/* LIGHTBOX */
+
 .lightbox {
     display: none;
     position: fixed;
@@ -106,4 +127,34 @@ nav a:hover {
         transform: scale(1);
         opacity: 1;
     }
+}
+
+/* COUNTER */
+
+.counter {
+    font-family: "Onest", sans-serif;
+    color: rgba(166, 166, 184, 0.8);
+    font-size: 14px;
+    text-align: center;
+    padding: 4px;
+}
+
+/* CAT ANIMATION */
+
+.random-cat {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s ease;
+}
+
+.random-cat.loaded {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+.gallery__column p {
+    margin: 0;
+    text-align: center;
+    font-size: "Onest";
 }

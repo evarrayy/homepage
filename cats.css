@@ -1,0 +1,155 @@
+
+@font-face {
+    font-family: "Onest";
+    src: url("fonts/Onest/Onest-VariableFont_wght.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    background: #111118 url("pics/pipes.svg") center / cover no-repeat fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+nav {
+    align-self: flex-start;
+    font-family: "Onest";
+    font-size: 26px;
+    margin-top: 7px;
+    display: flex;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #E1E1EC;
+}
+
+nav a:hover {
+    transform: translateY(-3px);
+    color: #eba1bc;
+}
+
+.nav__mainLink {
+    margin-right: 15px;
+}
+
+.nav__links {
+    display: flex;
+    gap: 10px;
+}
+
+.nav__links a {
+    color: #eba0ac;
+}
+
+.layout {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+/* GALLERY */
+
+.gallery {
+    display: flex;
+    gap: 15px;
+
+    font-family: "Onest";
+    background: #181822;
+    color: #E1E1EC;
+    padding: 20px;
+    width: 670px;
+    border: 3px solid #37374E;
+    box-sizing: border-box;
+}
+
+.gallery__column {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 15px;
+    min-width: 0;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+
+    transition: transform 0.2s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.01);
+    cursor: pointer;
+}
+
+/* LIGHTBOX */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+
+    background: rgba(0, 0, 0, 0.85);
+
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90vh;
+    object-fit: contain;
+
+    border: 3px solid #37374E;
+
+    animation: zoomIn 0.2s ease;
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* COUNTER */
+
+.counter {
+    font-family: "Onest", sans-serif;
+    color: rgba(166, 166, 184, 0.8);
+    font-size: 14px;
+    text-align: center;
+    padding: 4px;
+}
+
+/* CAT ANIMATION */
+
+.random-cat {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+    transition:
+        opacity 0.4s ease,
+        transform 0.4s ease;
+}
+
+.random-cat.loaded {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
