@@ -7,6 +7,7 @@
     <script src="js/pos.js" defer></script>
     <script src="js/counter.js" defer></script>
     <script src="js/age.js" defer></script>
+    <script src="js/i18n.js"></script>
     <link rel="icon" type="image/png" href="pics/favicon.png">
 </head>
 <body>
@@ -23,14 +24,14 @@
         <div class="profile">
                 <div class="profile__textBlock">
                     <h3 class="animate delay-2">(－_－) zzZ</h3>
-                    <p class="animate delay-2">приветиик~~<br>егорка, <span id="age">15.000000</span> лет, энтузиаст, линуксоид. занимаюсь фигней люблю котиков <span class="maroon-p">мяу мяу</span></p>
+                    <p data-i18n="index_hi" class="animate delay-2">приветиик~~<br>егорка, <span id="age">15.000000</span> лет, энтузиаст, линуксоид. занимаюсь фигней люблю котиков <span class="maroon-p">мяу мяу</span></p>
                     <div class="profile__badges">
                       <a class="badges__badge animate delay-3" href="https://t.me/evarray" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Telegram-89b4fa?style=for-the-badge&logo=telegram&logoColor=11111b" alt="Telegram"></a>
                       <a class="badges__badge animate delay-4" href="https://listenbrainz.org/user/Evarray/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/ListenBrainz-fab387?style=for-the-badge&logo=musicbrainz&logoColor=11111b" alt="ListenBrainz"></a>
                       <a class="badges__badge animate delay-5" href="https://steamcommunity.com/id/d3v1lstr4nd/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Steam-b4befe?style=for-the-badge&logo=steam&logoColor=11111b" alt="Steam"></a>                </div>
                 </div>
                 <div class="pfp">
-                    <img src="pics/index/pfp.jpg" alt="Моя сасная ава" width="220" height="220"/>
+                    <img src="pics/index/pfp.jpg" width="220" height="220"/>
                 </div>
             </div>
         <div class="meme">
@@ -66,6 +67,10 @@
     <div class="lizard-pos">
         <img class="lizard" src="pics/index/plushie_lizard.png" width="110" height="110"/>
     </div>
+    <div class="change-lang">
+        <button onclick="setLanguage('ru')">ru</button>
+        <button onclick="setLanguage('en')">en</button>
+    </div>
 
     <audio id="weh" src="sounds/weh.ogg"></audio>
     <audio id="hew" src="sounds/hew.ogg"></audio>
@@ -73,7 +78,7 @@
     <script>
         const img = document.querySelector(".lizard");
 
-        const isAntiLizard = Math.random() < 0.5;
+        const isAntiLizard = Math.random() < 0.05;
 
         const sound = document.getElementById(
             isAntiLizard ? "hew" : "weh"
