@@ -193,7 +193,7 @@ nav a:hover {
     font-variant-numeric: tabular-nums;
     font-size: 20px;
 }
-.change-lang {
+.change_lang {
     position: fixed;
     bottom: 5px;
     right: 5px;
@@ -201,7 +201,7 @@ nav a:hover {
     padding: 3px;
 
 }
-.change-lang button {
+.change_lang button {
     font-family: "Onest";
     border-radius: 0;
     width: 37px;
