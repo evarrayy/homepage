@@ -1,5 +1,6 @@
 const translations = {
     ru: {
+      literally_me: "буквально яяяяя (づ ◕‿◕ )づ",
       about_me: "егорка, 15, просто дурачок :Р<br>я линуксоид (i use arch btw), селфхостер, перепрошиваю всякие устройства и пишу код. Обожаю фотографировать и ретро девайсики :3<br>а еще я:",
       playing: "играю -> ",
       communicating: "общаюсь -> ",
@@ -21,7 +22,8 @@ const translations = {
     },
 
   en: {
-      // я хз чо делать, сюда надо вот версию английскую, сверху версия русскоязычкая, да я ленивый, а ну еще теги типа <br> системные, их оставляй
+  // я хз чо делать, сюда надо вот версию английскую, сверху версия русскоязычкая, да я ленивый, а ну еще теги типа <br> системные, их оставляй
+      literally_me: "literally meeeee (づ ◕‿◕ )づ",
       about_me: "Egorka, 15, silly :Р<br>I'm a linux geek (i use arch btw), self-hoster, love tinkering with devices and writing code. I love taking photos and retro devices :3<br>also I'm:",
       playing: "playing -> ",
       communicating: "talking -> ",
